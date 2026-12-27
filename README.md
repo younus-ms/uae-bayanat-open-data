@@ -1,5 +1,8 @@
 # بيانات الإمارات المفتوحة — UAE Bayanat Open Data
 
+**أسئلة يجيبها:** أي الجهات تنشر أكثر؟ وأي مجموعات بلا ترخيص موحّد؟
+**Questions it answers:** Which entities publish most, and which datasets carry no single licence?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -76,3 +79,17 @@ python3 build_snapshot.py     # من data/raw/catalog_rows.json إلى data/snap
 python3 build/build.py        # إلى app/UAE-Bayanat.html
 python3 verify.py             # التحقق المستقل + مقارنة الصفحة المطبوعة
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build.py` to run after fetching the data from the source.
